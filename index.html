@@ -173,6 +173,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     </div>
     <ul class="list" id="list">
       <!-- Fallback when JavaScript is off -->
+      <li class="item"><time>Dec 22, 2026</time><div><h3><a href="introducing_jane.html">Beyond agentic execution: Introducing Jane</a></h3></div><div class="side">v0.2</div></li>
       <li class="item"><time>Oct 24, 2026</time><div><h3><a href="pathbook_mlops.html">Pathbook: the MLOps engagement</a></h3></div><div class="side">Template</div></li>
       <li class="item"><time>Oct 8, 2026</time><div><h3><a href="agent_orchestrator_reference.html">A well-built agent orchestrator</a></h3></div><div class="side">v1.0</div></li>
       <li class="item"><time>Oct 7, 2026</time><div><h3><a href="verification_contract.html">The verification contract</a></h3></div><div class="side">v1.0</div></li>
@@ -212,6 +213,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
    featured: true puts an article in the lead slot (else the newest).
    --------------------------------------------------------------- */
 const ARTICLES = [
+  {
+    href: "introducing_jane.html",
+    title: "Beyond agentic execution: Introducing Jane",
+    dek: "What happens when the agents finish their work? An introduction to Jane, an independent exploration of how knowledge can persist, be reconciled and be corrected across separate agentic experiences, so that future work benefits from earlier work without treating yesterday's conclusions as permanent truth.",
+    date: "2026-12-22",
+    version: "0.2",
+    type: "Field note",
+    topics: ["Agents", "LLM systems"],
+    minutes: 3,
+    featured: false,
+    sections: ["Beyond memory","Meet Jane","What should carry forward?"]
+  },
   {
     href: "pathbook_mlops.html",
     title: "Pathbook: the MLOps engagement",
